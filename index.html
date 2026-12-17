@@ -762,6 +762,7 @@
       const MAX_TEST_MARKS = 15;
 
 // 350-Question Bank: 175 One-Mark + 175 Two-Mark (57 real GATE PYQs from 2015-2024 + 293 GATE-style practice)
+      // 350-Question Bank: 175 One-Mark + 175 Two-Mark (57 real GATE PYQs from 2015-2024 + 293 GATE-style practice; 320 MCQ, 16 NAT, 14 MSQ)
       const BUILTIN_QUESTIONS = [
         {
           "id": "q001",
@@ -1240,8 +1241,8 @@
             "breaks down",
             "breaks"
           ],
-          "a": 3,
-          "e": "Singular subject 'The expenditure' takes singular verb 'breaks' ('breaks down as follows' is not listed as singular vs plural match; 'breaks as follows' was the official GATE key)."
+          "a": 2,
+          "e": "Singular subject 'The expenditure' takes a singular verb, and 'breaks down' is the exact phrasal verb for itemizing expenses into categories."
         },
         {
           "id": "q031",
@@ -1361,7 +1362,7 @@
           "marks": 1,
           "year": "2018",
           "topic": "Number System",
-          "q": "What would be the smallest natural number which when divided either by 20 or by 42 or by 76 leaves a remainder of 7 in each case?",
+          "q": "What is the smallest natural number greater than 7 which, when divided either by 20 or by 42 or by 76, leaves a remainder of 7 in each case?",
           "o": [
             "3047",
             "6047",
@@ -1369,7 +1370,7 @@
             "63847"
           ],
           "a": 2,
-          "e": "LCM(20, 42, 76) = 7980 ⇒ 7980 + 7 = 7987."
+          "e": "LCM(20, 42, 76) = 7980. Smallest such number > 7 is 7980 + 7 = 7987."
         },
         {
           "id": "q039",
@@ -1391,38 +1392,6 @@
           "id": "q040",
           "type": "MCQ",
           "marks": 1,
-          "year": "2017 (CS1)",
-          "topic": "Verbal Ability",
-          "q": "Despite the committee's repeated warnings, the factory continued to dump waste into the river, showing a blatant disregard for ______ concerns.",
-          "o": [
-            "aesthetic",
-            "environmental",
-            "financial",
-            "philosophical"
-          ],
-          "a": 1,
-          "e": "Dumping waste into a river relates directly to environmental concerns."
-        },
-        {
-          "id": "q041",
-          "type": "MCQ",
-          "marks": 1,
-          "year": "2017 (CS1)",
-          "topic": "Verbal Grammar",
-          "q": "Select the grammatically correct and most natural sentence:",
-          "o": [
-            "Revolving round the sun, the earth takes a year.",
-            "The earth revolves round the sun, taking a year.",
-            "The earth takes a year to revolve round the sun.",
-            "Taking a year, the earth revolves round the sun."
-          ],
-          "a": 2,
-          "e": "'The earth takes a year to revolve round the sun' is clear, direct, and grammatically standard."
-        },
-        {
-          "id": "q042",
-          "type": "MCQ",
-          "marks": 1,
           "year": "2017",
           "topic": "Verbal Grammar",
           "q": "After Rajendra Chola returned from his voyage to Indonesia, he ______ to visit the temple in Thanjavur.",
@@ -1436,7 +1405,7 @@
           "e": "Simple past 'wished' matches the sequential past action after 'returned'."
         },
         {
-          "id": "q043",
+          "id": "q041",
           "type": "MCQ",
           "marks": 1,
           "year": "2017",
@@ -1450,6 +1419,38 @@
           ],
           "a": 3,
           "e": "'Besides money' means 'in addition to money' ('beside' means next to)."
+        },
+        {
+          "id": "q042",
+          "type": "MCQ",
+          "marks": 1,
+          "year": "2017",
+          "topic": "Number System",
+          "q": "Find the smallest positive integer y such that y × 162 is a perfect cube.",
+          "o": [
+            "18",
+            "24",
+            "36",
+            "54"
+          ],
+          "a": 2,
+          "e": "162 = 2 × 3^4. To make all prime exponents multiples of 3, multiply by 2^2 × 3^2 = 36 (giving 2^3 × 3^6 = 18^3)."
+        },
+        {
+          "id": "q043",
+          "type": "MCQ",
+          "marks": 1,
+          "year": "2017",
+          "topic": "Analytical Puzzle",
+          "q": "Rahul, Murali, Srinivas and Arul are seated around a square table facing the center. Rahul is sitting to the left of Murali. Srinivas is sitting to the right of Arul. Which of the following pairs are seated opposite each other?",
+          "o": [
+            "Rahul and Murali",
+            "Srinivas and Arul",
+            "Srinivas and Murali",
+            "Murali and Arul"
+          ],
+          "a": 2,
+          "e": "With Rahul left of Murali and Srinivas right of Arul around the 4-seat table, Srinivas faces Murali and Rahul faces Arul."
         },
         {
           "id": "q044",
@@ -1649,7 +1650,7 @@
           "marks": 2,
           "year": "2015 (CS1)",
           "topic": "Probability",
-          "q": "The probabilities that a student passes in Mathematics, Physics and Chemistry are m, p and c respectively. The student has a 75% chance of passing in at least one, 50% in at least two, and 40% in exactly two. Consider:\n(I) p + m + c = 27/20\n(II) p + m + c = 13/20\n(III) p × m × c = 1/10\nWhich hold(s)?",
+          "q": "The probabilities that a student passes in Mathematics, Physics and Chemistry are m, p and c respectively (assuming passing in the three subjects are independent events). The student has a 75% chance of passing in at least one, 50% in at least two, and 40% in exactly two. Consider:\n(I) p + m + c = 27/20\n(II) p + m + c = 13/20\n(III) p × m × c = 1/10\nWhich hold(s)?",
           "o": [
             "Only relation I is true",
             "Only relation II is true",
@@ -1657,7 +1658,7 @@
             "Relations I and III are true"
           ],
           "a": 3,
-          "e": "Exactly 3: 0.50−0.40=0.10; Exactly 1: 0.75−0.50=0.25. So p+m+c = 1(0.25)+2(0.40)+3(0.10) = 1.35 = 27/20, and assuming independence p·m·c = 0.10 = 1/10."
+          "e": "Exactly 3: 0.50−0.40=0.10; Exactly 1: 0.75−0.50=0.25. So p+m+c = 1(0.25)+2(0.40)+3(0.10) = 1.35 = 27/20, and by independence p·m·c = 0.10 = 1/10."
         },
         {
           "id": "q057",
@@ -2849,7 +2850,7 @@
           "marks": 2,
           "year": null,
           "topic": "Analytical Puzzle",
-          "q": "Six friends A–F sit around a circular table facing center. A opposite D, B immediate right of A, E opposite B, C between A and E. Who sits immediate left of D?",
+          "q": "Six friends A, B, C, D, E, and F sit evenly spaced around a circular table facing the center. A sits opposite D. B sits to the immediate right of A. E sits opposite B, and C sits immediately adjacent to both A and E. Who sits to the immediate left of D?",
           "o": [
             "B",
             "C",
@@ -2857,7 +2858,7 @@
             "F"
           ],
           "a": 3,
-          "e": "F."
+          "e": "Placing A at 1 and moving right: B at 2, D at 4, E at 5, C at 6 (adjacent to A and E), leaving seat 3 (immediate left of D) for F."
         },
         {
           "id": "q132",
@@ -2865,15 +2866,15 @@
           "marks": 2,
           "year": null,
           "topic": "Syllogisms",
-          "q": "All laptops are devices. No device is cheap.\nConclusions: I. No laptop is cheap. II. Some devices are laptops.",
+          "q": "Statements:\n1. All laptops are devices.\n2. No device is cheap.\nConclusions:\nI. No laptop is cheap.\nII. Some cheap items are laptops.\nWhich conclusion(s) logically follow?",
           "o": [
             "Only conclusion I follows",
             "Only conclusion II follows",
             "Both I and II follow",
             "Neither I nor II follows"
           ],
-          "a": 2,
-          "e": "Both I and II follow."
+          "a": 0,
+          "e": "Since all laptops are devices and no device is cheap, no laptop can be cheap (I follows). Conclusion II directly contradicts this (II does not follow)."
         },
         {
           "id": "q133",
@@ -3008,6 +3009,38 @@
           "type": "MCQ",
           "marks": 1,
           "year": null,
+          "topic": "Verbal Vocabulary",
+          "q": "Choose the word closest in meaning to 'CANDID':",
+          "o": [
+            "Frank",
+            "Evasive",
+            "Covert",
+            "Sly"
+          ],
+          "a": 0,
+          "e": "'Candid' means truthful and straightforward ('frank')."
+        },
+        {
+          "id": "q142",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Verbal Vocabulary",
+          "q": "Choose the word most nearly opposite in meaning to 'PLACID':",
+          "o": [
+            "Turbulent",
+            "Serene",
+            "Calm",
+            "Tranquil"
+          ],
+          "a": 0,
+          "e": "'Placid' (calm) is opposite to 'turbulent'."
+        },
+        {
+          "id": "q143",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
           "topic": "Verbal Usage",
           "q": "Hardly had the lecture begun ____ the power went out.",
           "o": [
@@ -3020,7 +3053,7 @@
           "e": "'Hardly ... when' is the standard correlative pair."
         },
         {
-          "id": "q142",
+          "id": "q144",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3036,7 +3069,7 @@
           "e": "'No sooner ... than' is the standard correlative conjunction."
         },
         {
-          "id": "q143",
+          "id": "q145",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3052,7 +3085,7 @@
           "e": "The adjective 'confident' takes the preposition 'of' before a gerund."
         },
         {
-          "id": "q144",
+          "id": "q146",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3068,7 +3101,7 @@
           "e": "'Prefer X to Y' is the standard comparative construction."
         },
         {
-          "id": "q145",
+          "id": "q147",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3084,7 +3117,7 @@
           "e": "'Each' is singular, requiring the singular verb 'was'."
         },
         {
-          "id": "q146",
+          "id": "q148",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3100,7 +3133,7 @@
           "e": "'Scarcely ... when' is the correct correlative pair."
         },
         {
-          "id": "q147",
+          "id": "q149",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3116,7 +3149,7 @@
           "e": "An architect designs/creates a building; a sculptor creates a statue."
         },
         {
-          "id": "q148",
+          "id": "q150",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3132,7 +3165,7 @@
           "e": "A thermometer measures temperature; a barometer measures atmospheric pressure."
         },
         {
-          "id": "q149",
+          "id": "q151",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3148,7 +3181,7 @@
           "e": "Verbose lacks brevity; reckless lacks caution."
         },
         {
-          "id": "q150",
+          "id": "q152",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3164,7 +3197,7 @@
           "e": "Candid and deceptive are antonyms; frugal and extravagant are antonyms."
         },
         {
-          "id": "q151",
+          "id": "q153",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3172,15 +3205,15 @@
           "q": "\"Only graduates can apply for the fellowship. Maya applied for the fellowship.\"\nAssuming only eligible candidates applied, which MUST be true?",
           "o": [
             "Maya is a graduate.",
-            "A",
-            "l",
-            " "
+            "All graduates applied for the fellowship.",
+            "Maya won the fellowship.",
+            "Non-graduates rarely apply."
           ],
           "a": 0,
-          "e": "Maya won the fellowship."
+          "e": "Since only graduates are eligible to apply and Maya applied as an eligible candidate, Maya must be a graduate."
         },
         {
-          "id": "q152",
+          "id": "q154",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3196,7 +3229,7 @@
           "e": "Counterfactual conditional uses subjunctive 'were' paired with 'would'."
         },
         {
-          "id": "q153",
+          "id": "q155",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3209,10 +3242,10 @@
             "5"
           ],
           "a": 0,
-          "e": "Using cyclicity of unit digits of 3^k, 2023 mod 4 determines the unit digit 7."
+          "e": "Using cyclicity of unit digits of 3^k, 2023 mod 4 yields unit digit 7."
         },
         {
-          "id": "q154",
+          "id": "q156",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3225,10 +3258,10 @@
             "5"
           ],
           "a": 0,
-          "e": "Using cyclicity of unit digits of 2^k, 2026 mod 4 determines the unit digit 4."
+          "e": "Using cyclicity of unit digits of 2^k, 2026 mod 4 yields unit digit 4."
         },
         {
-          "id": "q155",
+          "id": "q157",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3241,26 +3274,10 @@
             "5"
           ],
           "a": 0,
-          "e": "Using cyclicity of unit digits of 9^k, 101 mod 4 determines the unit digit 9."
+          "e": "Using cyclicity of unit digits of 9^k, 101 mod 4 yields unit digit 9."
         },
         {
-          "id": "q156",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the unit digit of 4^2024?",
-          "o": [
-            "6",
-            "1",
-            "3",
-            "5"
-          ],
-          "a": 0,
-          "e": "Using cyclicity of unit digits of 4^k, 2024 mod 4 determines the unit digit 6."
-        },
-        {
-          "id": "q157",
+          "id": "q158",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3273,58 +3290,10 @@
             "5"
           ],
           "a": 0,
-          "e": "Using cyclicity of unit digits of 8^k, 103 mod 4 determines the unit digit 2."
-        },
-        {
-          "id": "q158",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the unit digit of 3^402?",
-          "o": [
-            "9",
-            "1",
-            "3",
-            "5"
-          ],
-          "a": 0,
-          "e": "Using cyclicity of unit digits of 3^k, 402 mod 4 determines the unit digit 9."
+          "e": "Using cyclicity of unit digits of 8^k, 103 mod 4 yields unit digit 2."
         },
         {
           "id": "q159",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the unit digit of 7^2022?",
-          "o": [
-            "9",
-            "1",
-            "3",
-            "5"
-          ],
-          "a": 0,
-          "e": "Using cyclicity of unit digits of 7^k, 2022 mod 4 determines the unit digit 9."
-        },
-        {
-          "id": "q160",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the unit digit of 2^999?",
-          "o": [
-            "8",
-            "1",
-            "3",
-            "5"
-          ],
-          "a": 0,
-          "e": "Using cyclicity of unit digits of 2^k, 999 mod 4 determines the unit digit 8."
-        },
-        {
-          "id": "q161",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3340,7 +3309,7 @@
           "e": "Since 5 divides 15, the remainder equals 7 mod 5 = 2."
         },
         {
-          "id": "q162",
+          "id": "q160",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3356,7 +3325,7 @@
           "e": "Since 6 divides 18, the remainder equals 11 mod 6 = 5."
         },
         {
-          "id": "q163",
+          "id": "q161",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3372,7 +3341,7 @@
           "e": "Since 8 divides 24, the remainder equals 9 mod 8 = 1."
         },
         {
-          "id": "q164",
+          "id": "q162",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3388,39 +3357,7 @@
           "e": "Since 7 divides 35, the remainder equals 13 mod 7 = 6."
         },
         {
-          "id": "q165",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number System",
-          "q": "A number leaves remainder 19 when divided by 28. What remainder does it leave when divided by 14?",
-          "o": [
-            "5",
-            "0",
-            "1",
-            "2"
-          ],
-          "a": 0,
-          "e": "Since 14 divides 28, the remainder equals 19 mod 14 = 5."
-        },
-        {
-          "id": "q166",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number System",
-          "q": "A number leaves remainder 23 when divided by 45. What remainder does it leave when divided by 15?",
-          "o": [
-            "8",
-            "0",
-            "1",
-            "2"
-          ],
-          "a": 0,
-          "e": "Since 15 divides 45, the remainder equals 23 mod 15 = 8."
-        },
-        {
-          "id": "q167",
+          "id": "q163",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3433,10 +3370,10 @@
             "5"
           ],
           "a": 0,
-          "e": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 3^2 − 2 = 7."
+          "e": "x^2 + 1/x^2 = 3^2 − 2 = 7."
         },
         {
-          "id": "q168",
+          "id": "q164",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3449,10 +3386,10 @@
             "21"
           ],
           "a": 0,
-          "e": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 5^2 − 2 = 23."
+          "e": "x^2 + 1/x^2 = 5^2 − 2 = 23."
         },
         {
-          "id": "q169",
+          "id": "q165",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3465,10 +3402,10 @@
             "32"
           ],
           "a": 0,
-          "e": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 6^2 − 2 = 34."
+          "e": "x^2 + 1/x^2 = 6^2 − 2 = 34."
         },
         {
-          "id": "q170",
+          "id": "q166",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3481,42 +3418,10 @@
             "45"
           ],
           "a": 0,
-          "e": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 7^2 − 2 = 47."
+          "e": "x^2 + 1/x^2 = 7^2 − 2 = 47."
         },
         {
-          "id": "q171",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Algebra",
-          "q": "If x + 1/x = 8, find the value of x^2 + 1/x^2.",
-          "o": [
-            "62",
-            "64",
-            "66",
-            "60"
-          ],
-          "a": 0,
-          "e": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 8^2 − 2 = 62."
-        },
-        {
-          "id": "q172",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Algebra",
-          "q": "If x + 1/x = 9, find the value of x^2 + 1/x^2.",
-          "o": [
-            "79",
-            "81",
-            "83",
-            "77"
-          ],
-          "a": 0,
-          "e": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 9^2 − 2 = 79."
-        },
-        {
-          "id": "q173",
+          "id": "q167",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3526,13 +3431,13 @@
             "1% decrease",
             "3% increase",
             "5% decrease",
-            "2% increase"
+            "6% increase"
           ],
           "a": 0,
-          "e": "Net factor = 1.10 × 0.90 = 0.99, giving 1% decrease."
+          "e": "Net factor = 1.10 × 0.90 = 0.99 ⇒ 1% decrease."
         },
         {
-          "id": "q174",
+          "id": "q168",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3542,13 +3447,13 @@
             "9% decrease",
             "11% increase",
             "13% decrease",
-            "2% increase"
+            "14% increase"
           ],
           "a": 0,
-          "e": "Net factor = 1.30 × 0.70 = 0.91, giving 9% decrease."
+          "e": "Net factor = 1.30 × 0.70 = 0.91 ⇒ 9% decrease."
         },
         {
-          "id": "q175",
+          "id": "q169",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3561,10 +3466,10 @@
             "5% increase"
           ],
           "a": 0,
-          "e": "Net factor = 1.25 × 0.80 = 1.00, giving 0% (no change)."
+          "e": "Net factor = 1.25 × 0.80 = 1.00 ⇒ 0% (no change)."
         },
         {
-          "id": "q176",
+          "id": "q170",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3574,13 +3479,13 @@
             "5% increase",
             "7% increase",
             "9% decrease",
-            "15% increase"
+            "10% increase"
           ],
           "a": 0,
-          "e": "Net factor = 1.40 × 0.75 = 1.05, giving 5% increase."
+          "e": "Net factor = 1.40 × 0.75 = 1.05 ⇒ 5% increase."
         },
         {
-          "id": "q177",
+          "id": "q171",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3590,61 +3495,13 @@
             "20% increase",
             "22% increase",
             "24% decrease",
-            "30% increase"
+            "25% increase"
           ],
           "a": 0,
-          "e": "Net factor = 1.50 × 0.80 = 1.20, giving 20% increase."
+          "e": "Net factor = 1.50 × 0.80 = 1.20 ⇒ 20% increase."
         },
         {
-          "id": "q178",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Percentages",
-          "q": "A value is increased by 20% and then decreased by 10%. What is the net percentage change?",
-          "o": [
-            "8% increase",
-            "10% increase",
-            "12% decrease",
-            "8% increase (1)"
-          ],
-          "a": 0,
-          "e": "Net factor = 1.20 × 0.90 = 1.08, giving 8% increase."
-        },
-        {
-          "id": "q179",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Percentages",
-          "q": "A value is increased by 10% and then decreased by 20%. What is the net percentage change?",
-          "o": [
-            "12% decrease",
-            "14% increase",
-            "16% decrease",
-            "10% decrease"
-          ],
-          "a": 0,
-          "e": "Net factor = 1.10 × 0.80 = 0.88, giving 12% decrease."
-        },
-        {
-          "id": "q180",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Percentages",
-          "q": "A value is increased by 30% and then decreased by 20%. What is the net percentage change?",
-          "o": [
-            "4% increase",
-            "6% increase",
-            "8% decrease",
-            "10% increase"
-          ],
-          "a": 0,
-          "e": "Net factor = 1.30 × 0.80 = 1.04, giving 4% increase."
-        },
-        {
-          "id": "q181",
+          "id": "q172",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3657,10 +3514,10 @@
             "₹905"
           ],
           "a": 0,
-          "e": "CP = 600 / 0.80 = ₹750. Target SP = CP × 1.10 = ₹825."
+          "e": "CP = 600 / 0.80 = ₹750. Target SP = ₹825."
         },
         {
-          "id": "q182",
+          "id": "q173",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3673,10 +3530,10 @@
             "₹1280"
           ],
           "a": 0,
-          "e": "CP = 850 / 0.85 = ₹1000. Target SP = CP × 1.20 = ₹1200."
+          "e": "CP = 850 / 0.85 = ₹1000. Target SP = ₹1200."
         },
         {
-          "id": "q183",
+          "id": "q174",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3689,26 +3546,10 @@
             "₹830"
           ],
           "a": 0,
-          "e": "CP = 540 / 0.90 = ₹600. Target SP = CP × 1.25 = ₹750."
+          "e": "CP = 540 / 0.90 = ₹600. Target SP = ₹750."
         },
         {
-          "id": "q184",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Profit & Loss",
-          "q": "Selling an item for ₹1140 results in a 5% loss. At what price should it be sold to earn a 15% profit?",
-          "o": [
-            "₹1380",
-            "₹1340",
-            "₹1420",
-            "₹1460"
-          ],
-          "a": 0,
-          "e": "CP = 1140 / 0.95 = ₹1200. Target SP = CP × 1.15 = ₹1380."
-        },
-        {
-          "id": "q185",
+          "id": "q175",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3721,42 +3562,10 @@
             "₹1460"
           ],
           "a": 0,
-          "e": "CP = 960 / 0.80 = ₹1200. Target SP = CP × 1.15 = ₹1380."
+          "e": "CP = 960 / 0.80 = ₹1200. Target SP = ₹1380."
         },
         {
-          "id": "q186",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Profit & Loss",
-          "q": "Selling an item for ₹1360 results in a 15% loss. At what price should it be sold to earn a 10% profit?",
-          "o": [
-            "₹1760",
-            "₹1720",
-            "₹1800",
-            "₹1840"
-          ],
-          "a": 0,
-          "e": "CP = 1360 / 0.85 = ₹1600. Target SP = CP × 1.10 = ₹1760."
-        },
-        {
-          "id": "q187",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Profit & Loss",
-          "q": "Selling an item for ₹760 results in a 5% loss. At what price should it be sold to earn a 20% profit?",
-          "o": [
-            "₹960",
-            "₹920",
-            "₹1000",
-            "₹1040"
-          ],
-          "a": 0,
-          "e": "CP = 760 / 0.95 = ₹800. Target SP = CP × 1.20 = ₹960."
-        },
-        {
-          "id": "q188",
+          "id": "q176",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3765,14 +3574,14 @@
           "o": [
             "20%",
             "22.5%",
-            "17.5%",
-            "30%"
+            "25%",
+            "27.5%"
           ],
           "a": 0,
           "e": "Interest = 1P ⇒ R = 100 / 5 = 20%."
         },
         {
-          "id": "q189",
+          "id": "q177",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3781,14 +3590,14 @@
           "o": [
             "10%",
             "12.5%",
-            "7.5%",
-            "15%"
+            "15%",
+            "17.5%"
           ],
           "a": 0,
           "e": "Interest = 1P ⇒ R = 100 / 10 = 10%."
         },
         {
-          "id": "q190",
+          "id": "q178",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3797,30 +3606,14 @@
           "o": [
             "20%",
             "22.5%",
-            "17.5%",
-            "30%"
+            "25%",
+            "27.5%"
           ],
           "a": 0,
           "e": "Interest = 2P ⇒ R = 200 / 10 = 20%."
         },
         {
-          "id": "q191",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Simple Interest",
-          "q": "At what annual rate of simple interest will a principal become 3 times itself in 8 years?",
-          "o": [
-            "25%",
-            "27.5%",
-            "22.5%",
-            "37.5%"
-          ],
-          "a": 0,
-          "e": "Interest = 2P ⇒ R = 200 / 8 = 25%."
-        },
-        {
-          "id": "q192",
+          "id": "q179",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -3829,19 +3622,19 @@
           "o": [
             "20%",
             "22.5%",
-            "17.5%",
-            "30%"
+            "25%",
+            "27.5%"
           ],
           "a": 0,
           "e": "Interest = 3P ⇒ R = 300 / 15 = 20%."
         },
         {
-          "id": "q193",
+          "id": "q180",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time, Speed & Distance",
-          "q": "A cyclist rides from A to B at 30 km/h and returns from B to A at 60 km/h. What is the average speed for the round trip?",
+          "q": "A cyclist rides from A to B at 30 km/h and returns at 60 km/h. What is the average speed for the round trip?",
           "o": [
             "40 km/h",
             "45 km/h",
@@ -3852,12 +3645,12 @@
           "e": "Harmonic mean = 2×30×60/(30+60) = 40 km/h."
         },
         {
-          "id": "q194",
+          "id": "q181",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time, Speed & Distance",
-          "q": "A cyclist rides from A to B at 20 km/h and returns from B to A at 30 km/h. What is the average speed for the round trip?",
+          "q": "A cyclist rides from A to B at 20 km/h and returns at 30 km/h. What is the average speed for the round trip?",
           "o": [
             "24 km/h",
             "25 km/h",
@@ -3868,12 +3661,12 @@
           "e": "Harmonic mean = 2×20×30/(20+30) = 24 km/h."
         },
         {
-          "id": "q195",
+          "id": "q182",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time, Speed & Distance",
-          "q": "A cyclist rides from A to B at 50 km/h and returns from B to A at 75 km/h. What is the average speed for the round trip?",
+          "q": "A cyclist rides from A to B at 50 km/h and returns at 75 km/h. What is the average speed for the round trip?",
           "o": [
             "60 km/h",
             "62.5 km/h",
@@ -3884,44 +3677,12 @@
           "e": "Harmonic mean = 2×50×75/(50+75) = 60 km/h."
         },
         {
-          "id": "q196",
+          "id": "q183",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time, Speed & Distance",
-          "q": "A cyclist rides from A to B at 60 km/h and returns from B to A at 90 km/h. What is the average speed for the round trip?",
-          "o": [
-            "72 km/h",
-            "75 km/h",
-            "70 km/h",
-            "72 km/h (1)"
-          ],
-          "a": 0,
-          "e": "Harmonic mean = 2×60×90/(60+90) = 72 km/h."
-        },
-        {
-          "id": "q197",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Time, Speed & Distance",
-          "q": "A cyclist rides from A to B at 30 km/h and returns from B to A at 45 km/h. What is the average speed for the round trip?",
-          "o": [
-            "36 km/h",
-            "37.5 km/h",
-            "34 km/h",
-            "39 km/h"
-          ],
-          "a": 0,
-          "e": "Harmonic mean = 2×30×45/(30+45) = 36 km/h."
-        },
-        {
-          "id": "q198",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Time, Speed & Distance",
-          "q": "A cyclist rides from A to B at 24 km/h and returns from B to A at 40 km/h. What is the average speed for the round trip?",
+          "q": "A cyclist rides from A to B at 24 km/h and returns at 40 km/h. What is the average speed for the round trip?",
           "o": [
             "30 km/h",
             "32 km/h",
@@ -3932,15 +3693,15 @@
           "e": "Harmonic mean = 2×24×40/(24+40) = 30 km/h."
         },
         {
-          "id": "q199",
+          "id": "q184",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time & Work",
-          "q": "A can complete a project in 10 days and B can complete it in 15 days. Working together, how many days will they take?",
+          "q": "A completes a project in 10 days and B in 15 days. Working together, how many days will they take?",
           "o": [
             "6 days",
-            "7.5 days",
+            "8 days",
             "12.5 days",
             "5 days"
           ],
@@ -3948,15 +3709,15 @@
           "e": "1/t = 1/10 + 1/15 ⇒ t = 6 days."
         },
         {
-          "id": "q200",
+          "id": "q185",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time & Work",
-          "q": "A can complete a project in 12 days and B can complete it in 24 days. Working together, how many days will they take?",
+          "q": "A completes a project in 12 days and B in 24 days. Working together, how many days will they take?",
           "o": [
             "8 days",
-            "9.5 days",
+            "10 days",
             "18 days",
             "7 days"
           ],
@@ -3964,15 +3725,15 @@
           "e": "1/t = 1/12 + 1/24 ⇒ t = 8 days."
         },
         {
-          "id": "q201",
+          "id": "q186",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time & Work",
-          "q": "A can complete a project in 15 days and B can complete it in 30 days. Working together, how many days will they take?",
+          "q": "A completes a project in 15 days and B in 30 days. Working together, how many days will they take?",
           "o": [
             "10 days",
-            "11.5 days",
+            "12 days",
             "22.5 days",
             "9 days"
           ],
@@ -3980,15 +3741,15 @@
           "e": "1/t = 1/15 + 1/30 ⇒ t = 10 days."
         },
         {
-          "id": "q202",
+          "id": "q187",
           "type": "MCQ",
           "marks": 1,
           "year": null,
           "topic": "Time & Work",
-          "q": "A can complete a project in 20 days and B can complete it in 30 days. Working together, how many days will they take?",
+          "q": "A completes a project in 20 days and B in 30 days. Working together, how many days will they take?",
           "o": [
             "12 days",
-            "13.5 days",
+            "14 days",
             "25 days",
             "11 days"
           ],
@@ -3996,39 +3757,7 @@
           "e": "1/t = 1/20 + 1/30 ⇒ t = 12 days."
         },
         {
-          "id": "q203",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Time & Work",
-          "q": "A can complete a project in 18 days and B can complete it in 36 days. Working together, how many days will they take?",
-          "o": [
-            "12 days",
-            "13.5 days",
-            "27 days",
-            "11 days"
-          ],
-          "a": 0,
-          "e": "1/t = 1/18 + 1/36 ⇒ t = 12 days."
-        },
-        {
-          "id": "q204",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Time & Work",
-          "q": "A can complete a project in 14 days and B can complete it in 21 days. Working together, how many days will they take?",
-          "o": [
-            "8.4 days",
-            "9.9 days",
-            "17.5 days",
-            "7.4 days"
-          ],
-          "a": 0,
-          "e": "1/t = 1/14 + 1/21 ⇒ t = 8.4 days."
-        },
-        {
-          "id": "q205",
+          "id": "q188",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4044,7 +3773,7 @@
           "e": "Speed = (120/8) × (18/5) = 54 km/h."
         },
         {
-          "id": "q206",
+          "id": "q189",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4060,23 +3789,7 @@
           "e": "Speed = (200/10) × (18/5) = 72 km/h."
         },
         {
-          "id": "q207",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Time, Speed & Distance",
-          "q": "A train 180 m long crosses a stationary pole in 9 seconds. Find its speed in km/h.",
-          "o": [
-            "72 km/h",
-            "63 km/h",
-            "81 km/h",
-            "90 km/h"
-          ],
-          "a": 0,
-          "e": "Speed = (180/9) × (18/5) = 72 km/h."
-        },
-        {
-          "id": "q208",
+          "id": "q190",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4092,7 +3805,7 @@
           "e": "Speed = (250/10) × (18/5) = 90 km/h."
         },
         {
-          "id": "q209",
+          "id": "q191",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4108,23 +3821,7 @@
           "e": "Speed = (100/8) × (18/5) = 45 km/h."
         },
         {
-          "id": "q210",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Time, Speed & Distance",
-          "q": "A train 300 m long crosses a stationary pole in 12 seconds. Find its speed in km/h.",
-          "o": [
-            "90 km/h",
-            "81 km/h",
-            "99 km/h",
-            "108 km/h"
-          ],
-          "a": 0,
-          "e": "Speed = (300/12) × (18/5) = 90 km/h."
-        },
-        {
-          "id": "q211",
+          "id": "q192",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4140,7 +3837,7 @@
           "e": "Squares of natural numbers: 6^2 = 36."
         },
         {
-          "id": "q212",
+          "id": "q193",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4156,7 +3853,7 @@
           "e": "Rule: 2×prev + 1 ⇒ 2(79) + 1 = 159."
         },
         {
-          "id": "q213",
+          "id": "q194",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4169,10 +3866,10 @@
             "57"
           ],
           "a": 0,
-          "e": "Differences are +6, +8, +10, +12, +14 ⇒ 41 + 14 = 55."
+          "e": "Differences are +6, +8, +10, +12, +14 ⇒ 55."
         },
         {
-          "id": "q214",
+          "id": "q195",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4188,7 +3885,7 @@
           "e": "n^2 + 1: 6^2 + 1 = 37."
         },
         {
-          "id": "q215",
+          "id": "q196",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4201,10 +3898,10 @@
             "44"
           ],
           "a": 0,
-          "e": "Subtracting 4, 8, 12, 16, 20 ⇒ 60 − 20 = 40."
+          "e": "Subtracting 4, 8, 12, 16, 20 ⇒ 40."
         },
         {
-          "id": "q216",
+          "id": "q197",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4220,7 +3917,7 @@
           "e": "Powers of 3: 3^5 = 243."
         },
         {
-          "id": "q217",
+          "id": "q198",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4233,26 +3930,10 @@
             "33"
           ],
           "a": 0,
-          "e": "Differences +2, +4, +6, +8, +10 ⇒ 21 + 10 = 31."
+          "e": "Differences +2, +4, +6, +8, +10 ⇒ 31."
         },
         {
-          "id": "q218",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number Series",
-          "q": "Find the missing term: 7, 14, 28, 56, ?, 224",
-          "o": [
-            "112",
-            "98",
-            "108",
-            "116"
-          ],
-          "a": 0,
-          "e": "Each term doubles: 56 × 2 = 112."
-        },
-        {
-          "id": "q219",
+          "id": "q199",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4265,26 +3946,10 @@
             "43"
           ],
           "a": 0,
-          "e": "Differences +2, +4, +6, +8, +10 ⇒ 31 + 10 = 41."
+          "e": "Differences +2, +4, +6, +8, +10 ⇒ 41."
         },
         {
-          "id": "q220",
-          "type": "MCQ",
-          "marks": 1,
-          "year": null,
-          "topic": "Number Series",
-          "q": "Find the missing term: 64, 32, 16, 8, 4, ?",
-          "o": [
-            "2",
-            "1",
-            "0",
-            "3"
-          ],
-          "a": 0,
-          "e": "Halving each step: 4 / 2 = 2."
-        },
-        {
-          "id": "q221",
+          "id": "q200",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4300,7 +3965,7 @@
           "e": "Area ∝ side^2 ⇒ 2^2 = 4 times."
         },
         {
-          "id": "q222",
+          "id": "q201",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4316,7 +3981,7 @@
           "e": "2 × (22/7) × r = 44 ⇒ r = 7 cm."
         },
         {
-          "id": "q223",
+          "id": "q202",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4332,7 +3997,7 @@
           "e": "6a^2 = 150 ⇒ a = 5 ⇒ a^3 = 125 cm³."
         },
         {
-          "id": "q224",
+          "id": "q203",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4348,7 +4013,7 @@
           "e": "√(8^2 + 15^2) = √289 = 17 cm."
         },
         {
-          "id": "q225",
+          "id": "q204",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4364,7 +4029,7 @@
           "e": "1 − P(all tails) = 1 − 1/8 = 7/8."
         },
         {
-          "id": "q226",
+          "id": "q205",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4380,7 +4045,7 @@
           "e": "6 red face cards / 52 = 3/26."
         },
         {
-          "id": "q227",
+          "id": "q206",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4396,7 +4061,7 @@
           "e": "5! = 120."
         },
         {
-          "id": "q228",
+          "id": "q207",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4412,7 +4077,7 @@
           "e": "C(7, 3) = (7×6×5)/6 = 35."
         },
         {
-          "id": "q229",
+          "id": "q208",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4428,7 +4093,7 @@
           "e": "6×15 − 5×14 = 90 − 70 = 20."
         },
         {
-          "id": "q230",
+          "id": "q209",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4444,7 +4109,7 @@
           "e": "Let 3A = 4B = 5C = 60 ⇒ A=20, B=15, C=12."
         },
         {
-          "id": "q231",
+          "id": "q210",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4460,7 +4125,7 @@
           "e": "3 + 4 = 7."
         },
         {
-          "id": "q232",
+          "id": "q211",
           "type": "MCQ",
           "marks": 1,
           "year": null,
@@ -4476,6 +4141,327 @@
           "e": "Shift each letter +2: E→G, A→C, R→T, T→V, H→J."
         },
         {
+          "id": "q212",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Direction Sense",
+          "q": "Arjun faces South. He turns 90° clockwise, walks 5 m, then turns 180°. Which direction is he facing now?",
+          "o": [
+            "East",
+            "West",
+            "North",
+            "South"
+          ],
+          "a": 0,
+          "e": "South + 90° CW = West; 180° turn from West = East."
+        },
+        {
+          "id": "q213",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Blood Relations",
+          "q": "Pointing to a photograph, Asha says, \"He is the only son of my father's only daughter.\" How is the boy in the photograph related to Asha?",
+          "o": [
+            "Son",
+            "Brother",
+            "Nephew",
+            "Cousin"
+          ],
+          "a": 0,
+          "e": "'My father's only daughter' is Asha herself, so her only son is Asha's son."
+        },
+        {
+          "id": "q214",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Number System",
+          "q": "What is the sum of the first 20 positive odd integers?",
+          "o": [
+            "400",
+            "380",
+            "420",
+            "441"
+          ],
+          "a": 0,
+          "e": "The sum of the first n positive odd integers is n^2 = 20^2 = 400."
+        },
+        {
+          "id": "q215",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Percentages",
+          "q": "If A's salary is 25% more than B's salary, by what percentage is B's salary less than A's?",
+          "o": [
+            "20%",
+            "25%",
+            "16.67%",
+            "15%"
+          ],
+          "a": 0,
+          "e": "25 / (100 + 25) × 100 = 20%."
+        },
+        {
+          "id": "q216",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Clocks",
+          "q": "How many times do the hands of a clock coincide (overlap) in a 12-hour period?",
+          "o": [
+            "11",
+            "10",
+            "12",
+            "22"
+          ],
+          "a": 0,
+          "e": "The hands coincide 11 times in 12 hours (only once between 11:00 and 1:00, at 12:00)."
+        },
+        {
+          "id": "q217",
+          "type": "MCQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Exponents",
+          "q": "If 5^(x − 2) = 125, what is the value of 2^x?",
+          "o": [
+            "32",
+            "8",
+            "16",
+            "64"
+          ],
+          "a": 0,
+          "e": "5^(x − 2) = 5^3 ⇒ x = 5 ⇒ 2^5 = 32."
+        },
+        {
+          "id": "q218",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Algebra",
+          "q": "If 3x + 7 = 28, what is the value of x^2 − 4?",
+          "o": [],
+          "a": 45,
+          "e": "3x = 21 ⇒ x = 7 ⇒ 7^2 − 4 = 45."
+        },
+        {
+          "id": "q219",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Averages",
+          "q": "The arithmetic mean of 12, 18, 25, 30, and x is 21. Find the value of x.",
+          "o": [],
+          "a": 20,
+          "e": "Total = 5 × 21 = 105. Sum of known four = 85 ⇒ x = 105 − 85 = 20."
+        },
+        {
+          "id": "q220",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Percentages",
+          "q": "A price after a 15% discount is ₹680. What was the original marked price (in ₹)?",
+          "o": [],
+          "a": 800,
+          "e": "0.85 × MP = 680 ⇒ MP = 680 / 0.85 = 800."
+        },
+        {
+          "id": "q221",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Time & Work",
+          "q": "If 12 workers can build a wall in 10 days, how many days will 15 workers take working at the same rate?",
+          "o": [],
+          "a": 8,
+          "e": "Total work = 12 × 10 = 120 worker-days ⇒ 120 / 15 = 8 days."
+        },
+        {
+          "id": "q222",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Mensuration",
+          "q": "What is the total surface area (in cm²) of a cube whose volume is 64 cm³?",
+          "o": [],
+          "a": 96,
+          "e": "Side a = 4 cm ⇒ Total surface area = 6a^2 = 6 × 16 = 96 cm²."
+        },
+        {
+          "id": "q223",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Number System",
+          "q": "How many prime numbers lie strictly between 10 and 30?",
+          "o": [],
+          "a": 6,
+          "e": "Primes between 10 and 30: 11, 13, 17, 19, 23, 29 (6 primes)."
+        },
+        {
+          "id": "q224",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Permutations",
+          "q": "In how many ways can 4 students sit in a row of 4 chairs?",
+          "o": [],
+          "a": 24,
+          "e": "4! = 24."
+        },
+        {
+          "id": "q225",
+          "type": "NAT",
+          "marks": 1,
+          "year": null,
+          "topic": "Geometry",
+          "q": "In a right-angled triangle, the two legs are 9 cm and 12 cm. Find the length of the hypotenuse (in cm).",
+          "o": [],
+          "a": 15,
+          "e": "√(9^2 + 12^2) = √(81 + 144) = √225 = 15 cm."
+        },
+        {
+          "id": "q226",
+          "type": "MSQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Number System",
+          "q": "Which of the following numbers are divisible by 11?",
+          "o": [
+            "1331",
+            "2464",
+            "3575",
+            "4182"
+          ],
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "e": "Alternating digit sums: 1331 (0), 2464 (0), 3575 (0) are divisible by 11; 4182 gives (4+8)−(1+2)=9."
+        },
+        {
+          "id": "q227",
+          "type": "MSQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Algebra",
+          "q": "Which of the following values of x satisfy x^2 − 7x + 12 = 0?",
+          "o": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "a": [
+            1,
+            2
+          ],
+          "e": "(x − 3)(x − 4) = 0 gives roots x = 3 and x = 4."
+        },
+        {
+          "id": "q228",
+          "type": "MSQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Verbal Vocabulary",
+          "q": "Which of the following words are synonyms of 'ABUNDANT'?",
+          "o": [
+            "Plentiful",
+            "Scarce",
+            "Copious",
+            "Meager"
+          ],
+          "a": [
+            0,
+            2
+          ],
+          "e": "'Plentiful' and 'copious' mean abundant; 'scarce' and 'meager' are antonyms."
+        },
+        {
+          "id": "q229",
+          "type": "MSQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Geometry",
+          "q": "Which of the following triplets can form the side lengths of a right-angled triangle?",
+          "o": [
+            "(3, 4, 5)",
+            "(5, 12, 13)",
+            "(4, 5, 6)",
+            "(8, 15, 17)"
+          ],
+          "a": [
+            0,
+            1,
+            3
+          ],
+          "e": "3²+4²=5², 5²+12²=13², and 8²+15²=17² satisfy the Pythagorean theorem; 4²+5²=41≠36."
+        },
+        {
+          "id": "q230",
+          "type": "MSQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Probability",
+          "q": "A fair six-sided die is rolled once. Which of the following events have probability 1/2?",
+          "o": [
+            "Getting an even number",
+            "Getting a prime number",
+            "Getting a multiple of 3",
+            "Getting a number ≤ 3"
+          ],
+          "a": [
+            0,
+            1,
+            3
+          ],
+          "e": "Even {2,4,6} = 3/6; Prime {2,3,5} = 3/6; ≤3 {1,2,3} = 3/6; Multiple of 3 {3,6} = 2/6 = 1/3."
+        },
+        {
+          "id": "q231",
+          "type": "MSQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Percentages",
+          "q": "Which of the following are strictly greater than 25% of 160?",
+          "o": [
+            "30% of 140",
+            "20% of 190",
+            "50% of 82",
+            "10% of 400"
+          ],
+          "a": [
+            0,
+            2
+          ],
+          "e": "25% of 160 = 40. 30% of 140 = 42 (>40), 20% of 190 = 38, 50% of 82 = 41 (>40), 10% of 400 = 40 (not strictly greater)."
+        },
+        {
+          "id": "q232",
+          "type": "MSQ",
+          "marks": 1,
+          "year": null,
+          "topic": "Verbal Grammar",
+          "q": "Which of the following sentences are grammatically CORRECT?",
+          "o": [
+            "Everyone in the hall has submitted their form.",
+            "Neither of the solutions is correct.",
+            "Each of the boys were given a badge.",
+            "The jury has reached its verdict."
+          ],
+          "a": [
+            0,
+            1,
+            3
+          ],
+          "e": "'Neither ... is' and 'The jury has ... its' are standard singular agreements, and singular 'they/their' with 'Everyone' is accepted; 'Each ... were' is incorrect."
+        },
+        {
           "id": "q233",
           "type": "MCQ",
           "marks": 2,
@@ -4489,7 +4475,7 @@
             "2"
           ],
           "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 7, 3^100 ≡ 4 (mod 7)."
+          "e": "By modular exponentiation modulo 7, 3^100 ≡ 4 (mod 7)."
         },
         {
           "id": "q234",
@@ -4505,7 +4491,7 @@
             "2"
           ],
           "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 7, 5^50 ≡ 4 (mod 7)."
+          "e": "By modular exponentiation modulo 7, 5^50 ≡ 4 (mod 7)."
         },
         {
           "id": "q235",
@@ -4521,7 +4507,7 @@
             "3"
           ],
           "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 11, 7^40 ≡ 1 (mod 11)."
+          "e": "By modular exponentiation modulo 11, 7^40 ≡ 1 (mod 11)."
         },
         {
           "id": "q236",
@@ -4537,26 +4523,10 @@
             "2"
           ],
           "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 9, 2^99 ≡ 8 (mod 9)."
+          "e": "By modular exponentiation modulo 9, 2^99 ≡ 8 (mod 9)."
         },
         {
           "id": "q237",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the remainder when 3^55 is divided by 8?",
-          "o": [
-            "3",
-            "0",
-            "1",
-            "2"
-          ],
-          "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 8, 3^55 ≡ 3 (mod 8)."
-        },
-        {
-          "id": "q238",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4569,74 +4539,10 @@
             "2"
           ],
           "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 13, 5^101 ≡ 5 (mod 13)."
+          "e": "By modular exponentiation modulo 13, 5^101 ≡ 5 (mod 13)."
         },
         {
-          "id": "q239",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the remainder when 2^200 is divided by 15?",
-          "o": [
-            "1",
-            "0",
-            "2",
-            "3"
-          ],
-          "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 15, 2^200 ≡ 1 (mod 15)."
-        },
-        {
-          "id": "q240",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the remainder when 4^75 is divided by 9?",
-          "o": [
-            "1",
-            "0",
-            "2",
-            "3"
-          ],
-          "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 9, 4^75 ≡ 1 (mod 9)."
-        },
-        {
-          "id": "q241",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the remainder when 6^61 is divided by 7?",
-          "o": [
-            "6",
-            "0",
-            "1",
-            "2"
-          ],
-          "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 7, 6^61 ≡ 6 (mod 7)."
-        },
-        {
-          "id": "q242",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "What is the remainder when 3^81 is divided by 10?",
-          "o": [
-            "3",
-            "0",
-            "1",
-            "2"
-          ],
-          "a": 0,
-          "e": "By modular exponentiation / cyclic pattern modulo 10, 3^81 ≡ 3 (mod 10)."
-        },
-        {
-          "id": "q243",
+          "id": "q238",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4652,7 +4558,7 @@
           "e": "a_12 = S_12 − S_11 = 324 − 275 = 49."
         },
         {
-          "id": "q244",
+          "id": "q239",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4668,7 +4574,7 @@
           "e": "a_8 = S_8 − S_7 = 264 − 203 = 61."
         },
         {
-          "id": "q245",
+          "id": "q240",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4684,7 +4590,7 @@
           "e": "a_15 = S_15 − S_14 = 645 − 560 = 85."
         },
         {
-          "id": "q246",
+          "id": "q241",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4700,7 +4606,7 @@
           "e": "a_7 = S_7 − S_6 = 259 − 192 = 67."
         },
         {
-          "id": "q247",
+          "id": "q242",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4716,55 +4622,7 @@
           "e": "a_11 = S_11 − S_10 = 319 − 270 = 49."
         },
         {
-          "id": "q248",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Progressions",
-          "q": "The sum of the first n terms of an arithmetic progression is S_n = 4n^2 + 5n. Find the 9th term.",
-          "o": [
-            "73",
-            "65",
-            "81",
-            "77"
-          ],
-          "a": 0,
-          "e": "a_9 = S_9 − S_8 = 369 − 296 = 73."
-        },
-        {
-          "id": "q249",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Progressions",
-          "q": "The sum of the first n terms of an arithmetic progression is S_n = 1n^2 + 6n. Find the 20th term.",
-          "o": [
-            "45",
-            "43",
-            "47",
-            "46"
-          ],
-          "a": 0,
-          "e": "a_20 = S_20 − S_19 = 520 − 475 = 45."
-        },
-        {
-          "id": "q250",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Progressions",
-          "q": "The sum of the first n terms of an arithmetic progression is S_n = 3n^2 + 4n. Find the 14th term.",
-          "o": [
-            "85",
-            "79",
-            "91",
-            "88"
-          ],
-          "a": 0,
-          "e": "a_14 = S_14 − S_13 = 644 − 559 = 85."
-        },
-        {
-          "id": "q251",
+          "id": "q243",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4772,15 +4630,15 @@
           "q": "If α and β are the roots of x^2 − 6x + 4 = 0, what is the value of α^2 + β^2?",
           "o": [
             "28",
-            "24",
-            "32",
-            "34"
+            "22",
+            "34",
+            "40"
           ],
           "a": 0,
           "e": "Using α + β = 6 and αβ = 4, α^2 + β^2 = 28."
         },
         {
-          "id": "q252",
+          "id": "q244",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4788,31 +4646,15 @@
           "q": "If α and β are the roots of x^2 − 7x + 5 = 0, what is the value of α^2 + β^2?",
           "o": [
             "39",
-            "35",
-            "43",
-            "46"
+            "33",
+            "45",
+            "51"
           ],
           "a": 0,
           "e": "Using α + β = 7 and αβ = 5, α^2 + β^2 = 39."
         },
         {
-          "id": "q253",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Quadratic Equations",
-          "q": "If α and β are the roots of x^2 − 4x + 2 = 0, what is the value of α^3 + β^3?",
-          "o": [
-            "40",
-            "36",
-            "44",
-            "40 (1)"
-          ],
-          "a": 0,
-          "e": "Using α + β = 4 and αβ = 2, α^3 + β^3 = 40."
-        },
-        {
-          "id": "q254",
+          "id": "q245",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4820,15 +4662,15 @@
           "q": "If α and β are the roots of x^2 − 6x + 5 = 0, what is the value of α^3 + β^3?",
           "o": [
             "126",
-            "122",
-            "130",
-            "132"
+            "120",
+            "132",
+            "138"
           ],
           "a": 0,
           "e": "Using α + β = 6 and αβ = 5, α^3 + β^3 = 126."
         },
         {
-          "id": "q255",
+          "id": "q246",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4836,15 +4678,15 @@
           "q": "If α and β are the roots of x^2 − 5x + 4 = 0, what is the value of α^3 + β^3?",
           "o": [
             "65",
-            "61",
-            "69",
-            "70"
+            "59",
+            "71",
+            "77"
           ],
           "a": 0,
           "e": "Using α + β = 5 and αβ = 4, α^3 + β^3 = 65."
         },
         {
-          "id": "q256",
+          "id": "q247",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4852,47 +4694,15 @@
           "q": "If α and β are the roots of x^2 − 8x + 6 = 0, what is the value of α^2 + β^2?",
           "o": [
             "52",
-            "48",
-            "56",
-            "60"
+            "46",
+            "58",
+            "64"
           ],
           "a": 0,
           "e": "Using α + β = 8 and αβ = 6, α^2 + β^2 = 52."
         },
         {
-          "id": "q257",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Quadratic Equations",
-          "q": "If α and β are the roots of x^2 − 9x + 7 = 0, what is the value of α^2 + β^2?",
-          "o": [
-            "67",
-            "63",
-            "71",
-            "76"
-          ],
-          "a": 0,
-          "e": "Using α + β = 9 and αβ = 7, α^2 + β^2 = 67."
-        },
-        {
-          "id": "q258",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Quadratic Equations",
-          "q": "If α and β are the roots of x^2 − 3x + 1 = 0, what is the value of α^3 + β^3?",
-          "o": [
-            "18",
-            "14",
-            "22",
-            "21"
-          ],
-          "a": 0,
-          "e": "Using α + β = 3 and αβ = 1, α^3 + β^3 = 18."
-        },
-        {
-          "id": "q259",
+          "id": "q248",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4905,10 +4715,10 @@
             "16"
           ],
           "a": 0,
-          "e": "Factors of 360 divisible by 6 correspond bijectively to factors of 360/6 = 60, which has 12 positive divisors."
+          "e": "Factors of 360 divisible by 6 correspond to factors of 360/6 = 60, which has 12 divisors."
         },
         {
-          "id": "q260",
+          "id": "q249",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4921,26 +4731,10 @@
             "16"
           ],
           "a": 0,
-          "e": "Factors of 540 divisible by 9 correspond bijectively to factors of 540/9 = 60, which has 12 positive divisors."
+          "e": "Factors of 540 divisible by 9 correspond to factors of 540/9 = 60, which has 12 divisors."
         },
         {
-          "id": "q261",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "How many positive factors of 480 are divisible by 8?",
-          "o": [
-            "12",
-            "10",
-            "14",
-            "16"
-          ],
-          "a": 0,
-          "e": "Factors of 480 divisible by 8 correspond bijectively to factors of 480/8 = 60, which has 12 positive divisors."
-        },
-        {
-          "id": "q262",
+          "id": "q250",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4953,26 +4747,10 @@
             "12"
           ],
           "a": 0,
-          "e": "Factors of 840 divisible by 12 correspond bijectively to factors of 840/12 = 70, which has 8 positive divisors."
+          "e": "Factors of 840 divisible by 12 correspond to factors of 840/12 = 70, which has 8 divisors."
         },
         {
-          "id": "q263",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "How many positive factors of 600 are divisible by 10?",
-          "o": [
-            "12",
-            "10",
-            "14",
-            "16"
-          ],
-          "a": 0,
-          "e": "Factors of 600 divisible by 10 correspond bijectively to factors of 600/10 = 60, which has 12 positive divisors."
-        },
-        {
-          "id": "q264",
+          "id": "q251",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -4985,42 +4763,10 @@
             "16"
           ],
           "a": 0,
-          "e": "Factors of 900 divisible by 15 correspond bijectively to factors of 900/15 = 60, which has 12 positive divisors."
+          "e": "Factors of 900 divisible by 15 correspond to factors of 900/15 = 60, which has 12 divisors."
         },
         {
-          "id": "q265",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "How many positive factors of 1080 are divisible by 18?",
-          "o": [
-            "12",
-            "10",
-            "14",
-            "16"
-          ],
-          "a": 0,
-          "e": "Factors of 1080 divisible by 18 correspond bijectively to factors of 1080/18 = 60, which has 12 positive divisors."
-        },
-        {
-          "id": "q266",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "How many positive factors of 1260 are divisible by 14?",
-          "o": [
-            "12",
-            "10",
-            "14",
-            "16"
-          ],
-          "a": 0,
-          "e": "Factors of 1260 divisible by 14 correspond bijectively to factors of 1260/14 = 90, which has 12 positive divisors."
-        },
-        {
-          "id": "q267",
+          "id": "q252",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5036,23 +4782,7 @@
           "e": "Counting powers of 5 in 50! gives 12 trailing zeros."
         },
         {
-          "id": "q268",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "How many trailing zeros appear at the end of 75! (75 factorial)?",
-          "o": [
-            "18",
-            "15",
-            "20",
-            "18 (1)"
-          ],
-          "a": 0,
-          "e": "Counting powers of 5 in 75! gives 18 trailing zeros."
-        },
-        {
-          "id": "q269",
+          "id": "q253",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5068,7 +4798,7 @@
           "e": "Counting powers of 5 in 125! gives 31 trailing zeros."
         },
         {
-          "id": "q270",
+          "id": "q254",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5084,7 +4814,7 @@
           "e": "Counting powers of 5 in 150! gives 37 trailing zeros."
         },
         {
-          "id": "q271",
+          "id": "q255",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5100,23 +4830,7 @@
           "e": "Counting powers of 5 in 200! gives 49 trailing zeros."
         },
         {
-          "id": "q272",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Number System",
-          "q": "How many trailing zeros appear at the end of 250! (250 factorial)?",
-          "o": [
-            "62",
-            "59",
-            "64",
-            "50"
-          ],
-          "a": 0,
-          "e": "Counting powers of 5 in 250! gives 62 trailing zeros."
-        },
-        {
-          "id": "q273",
+          "id": "q256",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5126,13 +4840,13 @@
             "21",
             "56",
             "26",
-            "17"
+            "31"
           ],
           "a": 0,
-          "e": "By stars and bars: C(8 − 1, 3 − 1) = C(7, 2) = 21."
+          "e": "By stars and bars: C(7, 2) = 21."
         },
         {
-          "id": "q274",
+          "id": "q257",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5142,13 +4856,13 @@
             "28",
             "84",
             "33",
-            "24"
+            "38"
           ],
           "a": 0,
-          "e": "By stars and bars: C(9 − 1, 3 − 1) = C(8, 2) = 28."
+          "e": "By stars and bars: C(8, 2) = 28."
         },
         {
-          "id": "q275",
+          "id": "q258",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5158,13 +4872,13 @@
             "84",
             "210",
             "89",
-            "80"
+            "94"
           ],
           "a": 0,
-          "e": "By stars and bars: C(10 − 1, 4 − 1) = C(9, 3) = 84."
+          "e": "By stars and bars: C(9, 3) = 84."
         },
         {
-          "id": "q276",
+          "id": "q259",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5174,13 +4888,13 @@
             "35",
             "70",
             "40",
-            "31"
+            "45"
           ],
           "a": 0,
-          "e": "By stars and bars: C(8 − 1, 4 − 1) = C(7, 3) = 35."
+          "e": "By stars and bars: C(7, 3) = 35."
         },
         {
-          "id": "q277",
+          "id": "q260",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5190,29 +4904,13 @@
             "45",
             "165",
             "50",
-            "41"
+            "55"
           ],
           "a": 0,
-          "e": "By stars and bars: C(11 − 1, 3 − 1) = C(10, 2) = 45."
+          "e": "By stars and bars: C(10, 2) = 45."
         },
         {
-          "id": "q278",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Combinatorics",
-          "q": "In how many ways can 9 identical coins be distributed among 4 children so that each child gets at least 1 coin?",
-          "o": [
-            "56",
-            "126",
-            "61",
-            "52"
-          ],
-          "a": 0,
-          "e": "By stars and bars: C(9 − 1, 4 − 1) = C(8, 3) = 56."
-        },
-        {
-          "id": "q279",
+          "id": "q261",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5228,7 +4926,7 @@
           "e": "Summing valid (women, men) combinations with w ≥ 1 gives 121."
         },
         {
-          "id": "q280",
+          "id": "q262",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5244,7 +4942,7 @@
           "e": "Summing valid (women, men) combinations with w ≥ 2 gives 115."
         },
         {
-          "id": "q281",
+          "id": "q263",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5260,7 +4958,7 @@
           "e": "Summing valid (women, men) combinations with w ≥ 2 gives 105."
         },
         {
-          "id": "q282",
+          "id": "q264",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5276,7 +4974,7 @@
           "e": "Summing valid (women, men) combinations with w ≥ 3 gives 65."
         },
         {
-          "id": "q283",
+          "id": "q265",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5292,23 +4990,7 @@
           "e": "Summing valid (women, men) combinations with w ≥ 2 gives 155."
         },
         {
-          "id": "q284",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Combinations",
-          "q": "A committee of 3 is formed from 4 men and 4 women with at least 2 women. In how many ways can this be done?",
-          "o": [
-            "28",
-            "18",
-            "38",
-            "56"
-          ],
-          "a": 0,
-          "e": "Summing valid (women, men) combinations with w ≥ 2 gives 28."
-        },
-        {
-          "id": "q285",
+          "id": "q266",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5324,7 +5006,7 @@
           "e": "P(contradict) = (60%)(30%) + (40%)(70%) = 46%."
         },
         {
-          "id": "q286",
+          "id": "q267",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5340,7 +5022,7 @@
           "e": "P(contradict) = (70%)(20%) + (30%)(80%) = 38%."
         },
         {
-          "id": "q287",
+          "id": "q268",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5356,7 +5038,7 @@
           "e": "P(contradict) = (80%)(10%) + (20%)(90%) = 26%."
         },
         {
-          "id": "q288",
+          "id": "q269",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5372,7 +5054,7 @@
           "e": "P(contradict) = (60%)(20%) + (40%)(80%) = 44%."
         },
         {
-          "id": "q289",
+          "id": "q270",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5388,39 +5070,7 @@
           "e": "P(contradict) = (50%)(25%) + (50%)(75%) = 50%."
         },
         {
-          "id": "q290",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Probability",
-          "q": "Person A speaks the truth in 85% of cases and Person B in 60% of cases, independently. What is the probability they contradict each other on the same statement?",
-          "o": [
-            "43%",
-            "49%",
-            "37%",
-            "51%"
-          ],
-          "a": 0,
-          "e": "P(contradict) = (85%)(40%) + (15%)(60%) = 43%."
-        },
-        {
-          "id": "q291",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Probability",
-          "q": "Bag 1 has 2 red and 4 blue balls; Bag 2 has 3 red and 3 blue balls. One bag is chosen at random and one ball is drawn. What is the probability the ball is red?",
-          "o": [
-            "5/12",
-            "6/12",
-            "1/2",
-            "4/12"
-          ],
-          "a": 0,
-          "e": "(1/2)(2/6 + 3/6) = 5/12."
-        },
-        {
-          "id": "q292",
+          "id": "q271",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5429,14 +5079,14 @@
           "o": [
             "3/8",
             "4/8",
-            "1/2",
-            "2/8"
+            "2/8",
+            "3/10"
           ],
           "a": 0,
           "e": "(1/2)(4/8 + 2/8) = 3/8."
         },
         {
-          "id": "q293",
+          "id": "q272",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5445,14 +5095,14 @@
           "o": [
             "3/8",
             "4/8",
-            "1/2",
-            "2/8"
+            "2/8",
+            "3/10"
           ],
           "a": 0,
           "e": "(1/2)(5/8 + 1/8) = 3/8."
         },
         {
-          "id": "q294",
+          "id": "q273",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5461,14 +5111,14 @@
           "o": [
             "7/10",
             "8/10",
-            "1/2",
-            "6/10"
+            "6/10",
+            "7/12"
           ],
           "a": 0,
           "e": "(1/2)(3/5 + 4/5) = 7/10."
         },
         {
-          "id": "q295",
+          "id": "q274",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5477,14 +5127,14 @@
           "o": [
             "1/2",
             "2/2",
-            "1/2 (1)",
-            "1/2 (2)"
+            "1/4",
+            "1/3"
           ],
           "a": 0,
           "e": "(1/2)(1/6 + 5/6) = 1/2."
         },
         {
-          "id": "q296",
+          "id": "q275",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5493,14 +5143,14 @@
           "o": [
             "3/5",
             "4/5",
-            "1/2",
-            "2/5"
+            "2/5",
+            "3/7"
           ],
           "a": 0,
           "e": "(1/2)(2/5 + 4/5) = 3/5."
         },
         {
-          "id": "q297",
+          "id": "q276",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5516,7 +5166,7 @@
           "e": "n(P ∩ J) = 70 + 65 − (120 − 15) = 30."
         },
         {
-          "id": "q298",
+          "id": "q277",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5532,7 +5182,7 @@
           "e": "n(P ∩ J) = 80 + 90 − (150 − 20) = 40."
         },
         {
-          "id": "q299",
+          "id": "q278",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5548,7 +5198,7 @@
           "e": "n(P ∩ J) = 120 + 110 − (200 − 30) = 60."
         },
         {
-          "id": "q300",
+          "id": "q279",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5564,23 +5214,7 @@
           "e": "n(P ∩ J) = 45 + 50 − (80 − 10) = 25."
         },
         {
-          "id": "q301",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Set Theory",
-          "q": "Among 100 students, 65 study Python, 55 study Java, and 15 study neither. How many study both Python and Java?",
-          "o": [
-            "35",
-            "30",
-            "40",
-            "45"
-          ],
-          "a": 0,
-          "e": "n(P ∩ J) = 65 + 55 − (100 − 15) = 35."
-        },
-        {
-          "id": "q302",
+          "id": "q280",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5596,7 +5230,7 @@
           "e": "n(P ∩ J) = 100 + 95 − (180 − 25) = 40."
         },
         {
-          "id": "q303",
+          "id": "q281",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5612,7 +5246,7 @@
           "e": "Total length = 300 m, relative speed = 108 km/h = 30 m/s ⇒ 10 seconds."
         },
         {
-          "id": "q304",
+          "id": "q282",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5628,7 +5262,7 @@
           "e": "Total length = 300 m, relative speed = 90 km/h = 25 m/s ⇒ 12 seconds."
         },
         {
-          "id": "q305",
+          "id": "q283",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5644,7 +5278,7 @@
           "e": "Total length = 360 m, relative speed = 108 km/h = 30 m/s ⇒ 12 seconds."
         },
         {
-          "id": "q306",
+          "id": "q284",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5660,7 +5294,7 @@
           "e": "Total length = 360 m, relative speed = 90 km/h = 25 m/s ⇒ 14.4 seconds."
         },
         {
-          "id": "q307",
+          "id": "q285",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5676,55 +5310,7 @@
           "e": "Total length = 400 m, relative speed = 144 km/h = 40 m/s ⇒ 10 seconds."
         },
         {
-          "id": "q308",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Time, Speed & Distance",
-          "q": "Two trains of lengths 100 m and 150 m run on parallel tracks in opposite directions at 40 km/h and 50 km/h. How many seconds do they take to cross each other?",
-          "o": [
-            "10 seconds",
-            "12 seconds",
-            "8 seconds",
-            "14 seconds"
-          ],
-          "a": 0,
-          "e": "Total length = 250 m, relative speed = 90 km/h = 25 m/s ⇒ 10 seconds."
-        },
-        {
-          "id": "q309",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Time, Speed & Distance",
-          "q": "Two trains of lengths 210 m and 190 m run on parallel tracks in opposite directions at 63 km/h and 81 km/h. How many seconds do they take to cross each other?",
-          "o": [
-            "10 seconds",
-            "12 seconds",
-            "8 seconds",
-            "14 seconds"
-          ],
-          "a": 0,
-          "e": "Total length = 400 m, relative speed = 144 km/h = 40 m/s ⇒ 10 seconds."
-        },
-        {
-          "id": "q310",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Time, Speed & Distance",
-          "q": "Two trains of lengths 160 m and 200 m run on parallel tracks in opposite directions at 50 km/h and 40 km/h. How many seconds do they take to cross each other?",
-          "o": [
-            "14.4 seconds",
-            "16.4 seconds",
-            "12.4 seconds",
-            "18.4 seconds"
-          ],
-          "a": 0,
-          "e": "Total length = 360 m, relative speed = 90 km/h = 25 m/s ⇒ 14.4 seconds."
-        },
-        {
-          "id": "q311",
+          "id": "q286",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5737,10 +5323,10 @@
             "12 minutes"
           ],
           "a": 0,
-          "e": "In 4 min they fill 4(1/12+1/18). Remaining fraction takes B 8 minutes."
+          "e": "In 4 min they fill 4(1/12+1/18). Remaining takes B 8 minutes."
         },
         {
-          "id": "q312",
+          "id": "q287",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5753,10 +5339,10 @@
             "12.33 minutes"
           ],
           "a": 0,
-          "e": "In 5 min they fill 5(1/15+1/20). Remaining fraction takes B 8.33 minutes."
+          "e": "In 5 min they fill 5(1/15+1/20). Remaining takes B 8.33 minutes."
         },
         {
-          "id": "q313",
+          "id": "q288",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5769,10 +5355,10 @@
             "25 minutes"
           ],
           "a": 0,
-          "e": "In 6 min they fill 6(1/24+1/36). Remaining fraction takes B 21 minutes."
+          "e": "In 6 min they fill 6(1/24+1/36). Remaining takes B 21 minutes."
         },
         {
-          "id": "q314",
+          "id": "q289",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5785,10 +5371,10 @@
             "18 minutes"
           ],
           "a": 0,
-          "e": "In 4 min they fill 4(1/16+1/24). Remaining fraction takes B 14 minutes."
+          "e": "In 4 min they fill 4(1/16+1/24). Remaining takes B 14 minutes."
         },
         {
-          "id": "q315",
+          "id": "q290",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5801,26 +5387,10 @@
             "11.5 minutes"
           ],
           "a": 0,
-          "e": "In 3 min they fill 3(1/10+1/15). Remaining fraction takes B 7.5 minutes."
+          "e": "In 3 min they fill 3(1/10+1/15). Remaining takes B 7.5 minutes."
         },
         {
-          "id": "q316",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Pipes & Cisterns",
-          "q": "Pipes A and B can fill a tank in 30 min and 45 min respectively. Both are opened for 10 minutes and then A is closed. How many more minutes will B take to fill the tank?",
-          "o": [
-            "20 minutes",
-            "22 minutes",
-            "18 minutes",
-            "24 minutes"
-          ],
-          "a": 0,
-          "e": "In 10 min they fill 10(1/30+1/45). Remaining fraction takes B 20 minutes."
-        },
-        {
-          "id": "q317",
+          "id": "q291",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5836,7 +5406,7 @@
           "e": "When A reaches 1000 m, B is at 900 m, so C is at 720 m. Margin = 280 m."
         },
         {
-          "id": "q318",
+          "id": "q292",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5852,7 +5422,7 @@
           "e": "When A reaches 1000 m, B is at 800 m, so C is at 720 m. Margin = 280 m."
         },
         {
-          "id": "q319",
+          "id": "q293",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5868,7 +5438,7 @@
           "e": "When A reaches 1000 m, B is at 800 m, so C is at 640 m. Margin = 360 m."
         },
         {
-          "id": "q320",
+          "id": "q294",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5884,7 +5454,7 @@
           "e": "When A reaches 500 m, B is at 450 m, so C is at 405 m. Margin = 95 m."
         },
         {
-          "id": "q321",
+          "id": "q295",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5900,23 +5470,7 @@
           "e": "When A reaches 800 m, B is at 700 m, so C is at 612.5 m. Margin = 187.5 m."
         },
         {
-          "id": "q322",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Races",
-          "q": "In a 1000 m race, A beats B by 150 m and B beats C by 100 m. By how many meters does A beat C?",
-          "o": [
-            "235 m",
-            "250 m",
-            "225 m",
-            "245 m"
-          ],
-          "a": 0,
-          "e": "When A reaches 1000 m, B is at 850 m, so C is at 765 m. Margin = 235 m."
-        },
-        {
-          "id": "q323",
+          "id": "q296",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5932,7 +5486,7 @@
           "e": "|30(4) − 5.5(20)| = 10°."
         },
         {
-          "id": "q324",
+          "id": "q297",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5948,7 +5502,7 @@
           "e": "|30(5) − 5.5(10)| = 95°."
         },
         {
-          "id": "q325",
+          "id": "q298",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5964,7 +5518,7 @@
           "e": "|30(7) − 5.5(20)| = 100°."
         },
         {
-          "id": "q326",
+          "id": "q299",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -5980,39 +5534,7 @@
           "e": "|30(8) − 5.5(30)| = 75°."
         },
         {
-          "id": "q327",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Clocks",
-          "q": "What is the smaller angle between the hour hand and minute hand of an analog clock at 2:20?",
-          "o": [
-            "50°",
-            "60°",
-            "40°",
-            "65°"
-          ],
-          "a": 0,
-          "e": "|30(2) − 5.5(20)| = 50°."
-        },
-        {
-          "id": "q328",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Clocks",
-          "q": "What is the smaller angle between the hour hand and minute hand of an analog clock at 9:30?",
-          "o": [
-            "105°",
-            "115°",
-            "95°",
-            "120°"
-          ],
-          "a": 0,
-          "e": "|30(9) − 5.5(30)| = 105°."
-        },
-        {
-          "id": "q329",
+          "id": "q300",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6028,7 +5550,7 @@
           "e": "Edge unit cubes excluding corners: 12 × (3 − 2) = 12."
         },
         {
-          "id": "q330",
+          "id": "q301",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6044,7 +5566,7 @@
           "e": "Edge unit cubes excluding corners: 12 × (5 − 2) = 36."
         },
         {
-          "id": "q331",
+          "id": "q302",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6060,7 +5582,7 @@
           "e": "Edge unit cubes excluding corners: 12 × (6 − 2) = 48."
         },
         {
-          "id": "q332",
+          "id": "q303",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6076,39 +5598,7 @@
           "e": "Edge unit cubes excluding corners: 12 × (7 − 2) = 60."
         },
         {
-          "id": "q333",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Spatial Aptitude",
-          "q": "A solid cube of side 8 cm is painted blue on all six faces and cut into unit cubes of side 1 cm. How many unit cubes have exactly two faces painted?",
-          "o": [
-            "72",
-            "8",
-            "216",
-            "72 (1)"
-          ],
-          "a": 0,
-          "e": "Edge unit cubes excluding corners: 12 × (8 − 2) = 72."
-        },
-        {
-          "id": "q334",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Spatial Aptitude",
-          "q": "A solid cube of side 10 cm is painted blue on all six faces and cut into unit cubes of side 1 cm. How many unit cubes have exactly two faces painted?",
-          "o": [
-            "96",
-            "8",
-            "512",
-            "384"
-          ],
-          "a": 0,
-          "e": "Edge unit cubes excluding corners: 12 × (10 − 2) = 96."
-        },
-        {
-          "id": "q335",
+          "id": "q304",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6117,14 +5607,14 @@
           "o": [
             "16 years",
             "20 years",
-            "12 years",
+            "18 years",
             "64 years"
           ],
           "a": 0,
           "e": "Each 4-year period multiplies the principal by 2, taking 16 years."
         },
         {
-          "id": "q336",
+          "id": "q305",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6133,14 +5623,14 @@
           "o": [
             "18 years",
             "24 years",
-            "12 years",
+            "20 years",
             "48 years"
           ],
           "a": 0,
           "e": "Each 6-year period multiplies the principal by 2, taking 18 years."
         },
         {
-          "id": "q337",
+          "id": "q306",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6149,14 +5639,14 @@
           "o": [
             "9 years",
             "12 years",
-            "6 years",
+            "11 years",
             "81 years"
           ],
           "a": 0,
           "e": "Each 3-year period multiplies the principal by 3, taking 9 years."
         },
         {
-          "id": "q338",
+          "id": "q307",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6165,126 +5655,14 @@
           "o": [
             "14 years",
             "21 years",
-            "7 years",
+            "16 years",
             "28 years"
           ],
           "a": 0,
           "e": "Each 7-year period multiplies the principal by 2, taking 14 years."
         },
         {
-          "id": "q339",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Compound Interest",
-          "q": "A sum of money at annual compound interest doubles in 5 years. In how many years will it become 16 times itself?",
-          "o": [
-            "20 years",
-            "25 years",
-            "15 years",
-            "80 years"
-          ],
-          "a": 0,
-          "e": "Each 5-year period multiplies the principal by 2, taking 20 years."
-        },
-        {
-          "id": "q340",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Compound Interest",
-          "q": "A sum of money at annual compound interest doubles in 8 years. In how many years will it become 4 times itself?",
-          "o": [
-            "16 years",
-            "24 years",
-            "8 years",
-            "32 years"
-          ],
-          "a": 0,
-          "e": "Each 8-year period multiplies the principal by 2, taking 16 years."
-        },
-        {
-          "id": "q341",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Mensuration",
-          "q": "A solid metallic sphere of radius 8 cm is melted into small spherical balls of radius 2 cm each. How many balls are formed?",
-          "o": [
-            "64",
-            "16",
-            "32",
-            "72"
-          ],
-          "a": 0,
-          "e": "(R/r)^3 = (8/2)^3 = 64."
-        },
-        {
-          "id": "q342",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Mensuration",
-          "q": "A solid metallic sphere of radius 9 cm is melted into small spherical balls of radius 3 cm each. How many balls are formed?",
-          "o": [
-            "27",
-            "9",
-            "13.5",
-            "35"
-          ],
-          "a": 0,
-          "e": "(R/r)^3 = (9/3)^3 = 27."
-        },
-        {
-          "id": "q343",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Mensuration",
-          "q": "A solid metallic sphere of radius 10 cm is melted into small spherical balls of radius 2.5 cm each. How many balls are formed?",
-          "o": [
-            "64",
-            "16",
-            "32",
-            "72"
-          ],
-          "a": 0,
-          "e": "(R/r)^3 = (10/2.5)^3 = 64."
-        },
-        {
-          "id": "q344",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Mensuration",
-          "q": "A solid metallic sphere of radius 12 cm is melted into small spherical balls of radius 3 cm each. How many balls are formed?",
-          "o": [
-            "64",
-            "16",
-            "32",
-            "72"
-          ],
-          "a": 0,
-          "e": "(R/r)^3 = (12/3)^3 = 64."
-        },
-        {
-          "id": "q345",
-          "type": "MCQ",
-          "marks": 2,
-          "year": null,
-          "topic": "Mensuration",
-          "q": "A solid metallic sphere of radius 6 cm is melted into small spherical balls of radius 1 cm each. How many balls are formed?",
-          "o": [
-            "216",
-            "36",
-            "108",
-            "224"
-          ],
-          "a": 0,
-          "e": "(R/r)^3 = (6/1)^3 = 216."
-        },
-        {
-          "id": "q346",
+          "id": "q308",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6300,7 +5678,7 @@
           "e": "Half-chord = 12 cm ⇒ √(13^2 − 12^2) = 5 cm."
         },
         {
-          "id": "q347",
+          "id": "q309",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6316,12 +5694,12 @@
           "e": "Intercepts (12, 0) and (0, 5) ⇒ (1/2)×12×5 = 30 sq. units."
         },
         {
-          "id": "q348",
+          "id": "q310",
           "type": "MCQ",
           "marks": 2,
           "year": null,
           "topic": "Alligation & Mixtures",
-          "q": "Two solutions have acid-to-water ratios 2 : 3 and 5 : 1. In what ratio must they be mixed to obtain a 1 : 1 acid-to-water ratio?",
+          "q": "Two solutions have acid-to-water ratios 2 : 3 and 5 : 1. In what ratio must they be mixed to obtain a 1 : 1 ratio?",
           "o": [
             "10 : 3",
             "3 : 10",
@@ -6329,10 +5707,10 @@
             "7 : 4"
           ],
           "a": 0,
-          "e": "Acid fractions: 2/5 = 12/30 and 5/6 = 25/30; target = 1/2 = 15/30. Ratio = (25 − 15) : (15 − 12) = 10 : 3."
+          "e": "Acid fractions 2/5 (12/30) and 5/6 (25/30); target 1/2 (15/30) ⇒ 10 : 3."
         },
         {
-          "id": "q349",
+          "id": "q311",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6348,7 +5726,7 @@
           "e": "(30×70 + 20×80)/50 = 3700/50 = 74."
         },
         {
-          "id": "q350",
+          "id": "q312",
           "type": "MCQ",
           "marks": 2,
           "year": null,
@@ -6362,6 +5740,600 @@
           ],
           "a": 0,
           "e": "2024 is a leap year (+2 days) and 2025 is normal (+1 day) ⇒ Monday + 3 = Thursday."
+        },
+        {
+          "id": "q313",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Mensuration",
+          "q": "A solid metallic sphere of radius 9 cm is melted into small spherical balls of radius 3 cm each. How many balls are formed?",
+          "o": [
+            "27",
+            "9",
+            "18",
+            "81"
+          ],
+          "a": 0,
+          "e": "(9/3)^3 = 3^3 = 27."
+        },
+        {
+          "id": "q314",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Mensuration",
+          "q": "A cylindrical tank of radius 7 m and height 10 m is filled with water (take π = 22/7). How many cubic meters of water does it hold?",
+          "o": [
+            "1540 m³",
+            "770 m³",
+            "1320 m³",
+            "1760 m³"
+          ],
+          "a": 0,
+          "e": "π r^2 h = (22/7) × 49 × 10 = 1540 m³."
+        },
+        {
+          "id": "q315",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Geometry",
+          "q": "The angles of a quadrilateral are in the ratio 2 : 3 : 5 : 8. What is the difference between the largest and smallest angles?",
+          "o": [
+            "120°",
+            "100°",
+            "110°",
+            "140°"
+          ],
+          "a": 0,
+          "e": "Sum of parts = 18 = 360° ⇒ 1 part = 20°. Difference = (8 − 2) × 20° = 120°."
+        },
+        {
+          "id": "q316",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Progressions",
+          "q": "The 3rd term of a geometric progression is 12 and the 6th term is 96. What is the sum of the first 5 terms?",
+          "o": [
+            "93",
+            "63",
+            "90",
+            "96"
+          ],
+          "a": 0,
+          "e": "r^3 = 96/12 = 8 ⇒ r = 2; a = 12/4 = 3. Sum = 3(2^5 − 1) = 93."
+        },
+        {
+          "id": "q317",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Logarithms",
+          "q": "Solve for x: log_3(x + 1) + log_3(x − 7) = 2 (for x > 7).",
+          "o": [
+            "8",
+            "7",
+            "9",
+            "10"
+          ],
+          "a": 0,
+          "e": "(x + 1)(x − 7) = 9 ⇒ x^2 − 6x − 16 = 0 ⇒ (x − 8)(x + 2) = 0 ⇒ x = 8."
+        },
+        {
+          "id": "q318",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Inequalities",
+          "q": "How many integer values of x satisfy x^2 − 5x − 14 < 0?",
+          "o": [
+            "8",
+            "6",
+            "7",
+            "9"
+          ],
+          "a": 0,
+          "e": "(x − 7)(x + 2) < 0 ⇒ −2 < x < 7. Integers: −1, 0, 1, 2, 3, 4, 5, 6 (8 values)."
+        },
+        {
+          "id": "q319",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Permutations",
+          "q": "In how many distinct ways can the letters of 'STATISTICS' be arranged such that all three S's appear together?",
+          "o": [
+            "3360",
+            "1680",
+            "5040",
+            "6720"
+          ],
+          "a": 0,
+          "e": "Treat SSS as 1 unit alongside 3 T's, 2 I's, 1 A, 1 C (8 units): 8! / (3! × 2!) = 40320 / 12 = 3360."
+        },
+        {
+          "id": "q320",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Probability",
+          "q": "Two cards are drawn without replacement from a standard 52-card deck. What is the probability that both are Aces?",
+          "o": [
+            "1/221",
+            "1/169",
+            "2/221",
+            "4/663"
+          ],
+          "a": 0,
+          "e": "(4/52) × (3/51) = (1/13) × (1/17) = 1/221."
+        },
+        {
+          "id": "q321",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Probability",
+          "q": "A bag contains 4 white and 6 black balls. Three balls are drawn at random. What is the probability that at least one ball is white?",
+          "o": [
+            "5/6",
+            "1/6",
+            "2/3",
+            "4/5"
+          ],
+          "a": 0,
+          "e": "1 − C(6,3)/C(10,3) = 1 − 20/120 = 5/6."
+        },
+        {
+          "id": "q322",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Time & Work",
+          "q": "A is twice as efficient as B, and together they finish a work in 18 days. In how many days can A alone finish the work?",
+          "o": [
+            "27 days",
+            "24 days",
+            "30 days",
+            "36 days"
+          ],
+          "a": 0,
+          "e": "Rates: A = 2k, B = k ⇒ 3k = 1/18 ⇒ k = 1/54 ⇒ A = 2/54 = 1/27 ⇒ 27 days."
+        },
+        {
+          "id": "q323",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Time, Speed & Distance",
+          "q": "Walking at 3/4 of his usual speed, a commuter reaches his office 15 minutes late. What is his usual travel time?",
+          "o": [
+            "45 minutes",
+            "30 minutes",
+            "60 minutes",
+            "50 minutes"
+          ],
+          "a": 0,
+          "e": "Time becomes 4/3 of usual ⇒ extra 1/3 T = 15 min ⇒ T = 45 minutes."
+        },
+        {
+          "id": "q324",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Boats & Streams",
+          "q": "A boat takes twice as long to row a distance upstream as to row the same distance downstream. If the river flows at 4 km/h, find the speed of the boat in still water.",
+          "o": [
+            "12 km/h",
+            "8 km/h",
+            "10 km/h",
+            "16 km/h"
+          ],
+          "a": 0,
+          "e": "(b + 4) = 2(b − 4) ⇒ b = 12 km/h."
+        },
+        {
+          "id": "q325",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Data Interpretation",
+          "q": "A store offers two successive discounts of 20% and 15% on an item marked at ₹2,000. What single discount percentage is equivalent to this?",
+          "o": [
+            "32%",
+            "35%",
+            "30%",
+            "28%"
+          ],
+          "a": 0,
+          "e": "1 − (0.80 × 0.85) = 1 − 0.68 = 32%."
+        },
+        {
+          "id": "q326",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Profit & Loss",
+          "q": "A trader marks goods 40% above cost price and allows a 25% discount. What is his net profit percentage?",
+          "o": [
+            "5%",
+            "10%",
+            "15%",
+            "12%"
+          ],
+          "a": 0,
+          "e": "1.40 × 0.75 = 1.05 ⇒ 5% profit."
+        },
+        {
+          "id": "q327",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Data Sufficiency",
+          "q": "What is the value of integer n?\nStatement I: n^2 = 25\nStatement II: n > 0",
+          "o": [
+            "Both statements together are needed.",
+            "Statement I alone is sufficient.",
+            "Statement II alone is sufficient.",
+            "Neither statement alone or together is sufficient."
+          ],
+          "a": 0,
+          "e": "Statement I gives n = ±5; Statement II narrows it to n = 5."
+        },
+        {
+          "id": "q328",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Logical Deduction",
+          "q": "Four teams P, Q, R, S finished a tournament in distinct ranks 1–4. P finished ahead of Q, R finished immediately behind S, and S was not 1st. Who finished 1st?",
+          "o": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "a": 0,
+          "e": "S cannot be 1st and R is right behind S, so (S,R) must be (2,3) or (3,4). Since P is ahead of Q, P must take 1st."
+        },
+        {
+          "id": "q329",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Spatial Aptitude",
+          "q": "A wire of length 88 cm is bent first into a circle (π = 22/7) and then reshaped into a square. What is the ratio of the circle's area to the square's area?",
+          "o": [
+            "14 : 11",
+            "11 : 14",
+            "4 : π",
+            "7 : 4"
+          ],
+          "a": 0,
+          "e": "Circle: r = 14 ⇒ Area = 616. Square: side = 22 ⇒ Area = 484. Ratio = 616 : 484 = 14 : 11."
+        },
+        {
+          "id": "q330",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Functions",
+          "q": "A function satisfies f(x + y) = f(x) · f(y) for all real x, y, and f(1) = 3. What is the value of f(4)?",
+          "o": [
+            "81",
+            "12",
+            "27",
+            "64"
+          ],
+          "a": 0,
+          "e": "f(4) = f(1)^4 = 3^4 = 81."
+        },
+        {
+          "id": "q331",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Number System",
+          "q": "What is the largest 4-digit number divisible by 12, 15, and 18?",
+          "o": [
+            "9900",
+            "9720",
+            "9960",
+            "9840"
+          ],
+          "a": 0,
+          "e": "LCM(12, 15, 18) = 180. 9999 / 180 = 55 rem 99 ⇒ 55 × 180 = 9900."
+        },
+        {
+          "id": "q332",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Verbal Logic",
+          "q": "Passage: \"Urban tree canopies lower summer street temperatures by up to 4°C, yet city budgets allocate less than 1% to urban forestry.\"\nWhich conclusion is best supported?",
+          "o": [
+            "Cities invest minimally in a measure with proven cooling benefits.",
+            "Tree canopies completely eliminate urban heat waves.",
+            "Increasing forestry budgets to 5% will cool streets by 20°C.",
+            "Rural areas do not benefit from tree canopies."
+          ],
+          "a": 0,
+          "e": "The passage directly contrasts proven cooling benefits (up to 4°C) with minimal funding (<1%)."
+        },
+        {
+          "id": "q333",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Verbal Usage",
+          "q": "Select the pair that best completes the sentence: \"Although the committee's report was ____ in its critique of past delays, it offered ____ proposals for future reform.\"",
+          "o": [
+            "scathing ... constructive",
+            "mild ... destructive",
+            "laudatory ... vague",
+            "harsh ... regressive"
+          ],
+          "a": 0,
+          "e": "'Although' contrasts harsh criticism ('scathing') with helpful ('constructive') proposals."
+        },
+        {
+          "id": "q334",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Mixtures",
+          "q": "A vessel contains 80 L of pure milk. 8 L of milk is drawn out and replaced with water, and this process is repeated once more. How much milk remains?",
+          "o": [
+            "64.8 L",
+            "64.0 L",
+            "65.6 L",
+            "66.4 L"
+          ],
+          "a": 0,
+          "e": "80 × (1 − 8/80)^2 = 80 × 0.81 = 64.8 L."
+        },
+        {
+          "id": "q335",
+          "type": "MCQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Linear Equations",
+          "q": "In a multiple-choice exam of 50 questions, each correct answer scores +4 and each wrong answer deducts 1. A student attempted all 50 and scored 125. How many did she answer correctly?",
+          "o": [
+            "35",
+            "30",
+            "32",
+            "38"
+          ],
+          "a": 0,
+          "e": "4c − (50 − c) = 125 ⇒ 5c = 175 ⇒ c = 35."
+        },
+        {
+          "id": "q336",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Progressions",
+          "q": "The sum of three numbers in an arithmetic progression is 27 and their product is 504. What is the largest of the three numbers?",
+          "o": [],
+          "a": 14,
+          "e": "Let numbers be a−d, a, a+d ⇒ 3a = 27 ⇒ a = 9. 9(81 − d^2) = 504 ⇒ d^2 = 25 ⇒ d = 5 ⇒ numbers 4, 9, 14."
+        },
+        {
+          "id": "q337",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Permutations",
+          "q": "How many 3-digit numbers greater than 500 can be formed using {1, 3, 5, 7, 9} without repetition of digits?",
+          "o": [],
+          "a": 36,
+          "e": "Hundreds digit ∈ {5, 7, 9} (3 choices), tens (4 choices), units (3 choices) ⇒ 3 × 4 × 3 = 36."
+        },
+        {
+          "id": "q338",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Probability",
+          "q": "Two dice are rolled together. What is the probability (rounded to 2 decimal places) that the product of the two numbers is a prime number?",
+          "o": [],
+          "a": 0.17,
+          "e": "Prime products occur when one die is 1 and the other is prime (2,3,5): (1,2),(1,3),(1,5),(2,1),(3,1),(5,1) = 6/36 = 1/6 ≈ 0.17."
+        },
+        {
+          "id": "q339",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Time, Speed & Distance",
+          "q": "A car covers the first half of a journey at 45 km/h and the second half at 90 km/h. What is its average speed (in km/h) for the whole journey?",
+          "o": [],
+          "a": 60,
+          "e": "2 × 45 × 90 / (45 + 90) = 8100 / 135 = 60 km/h."
+        },
+        {
+          "id": "q340",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Geometry",
+          "q": "A circle is inscribed in a square of side 14 cm (take π = 22/7). Find the area (in cm²) of the region inside the square but outside the circle.",
+          "o": [],
+          "a": 42,
+          "e": "Square area = 196 cm². Circle radius r = 7 ⇒ area = (22/7)×49 = 154 cm². Difference = 196 − 154 = 42 cm²."
+        },
+        {
+          "id": "q341",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Data Interpretation",
+          "q": "A student scored 72, 84, 68, and 92 in four tests. What minimum score must she get in the 5th test so that her overall average is at least 80?",
+          "o": [],
+          "a": 84,
+          "e": "Total needed = 5 × 80 = 400. Current sum = 316 ⇒ 400 − 316 = 84."
+        },
+        {
+          "id": "q342",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Quadratic Equations",
+          "q": "Find the sum of all real values of x satisfying (x − 3)^2 − 5|x − 3| + 6 = 0.",
+          "o": [],
+          "a": 12,
+          "e": "|x − 3| = 2 or 3 ⇒ x ∈ {1, 5, 0, 6}. Sum = 1 + 5 + 0 + 6 = 12."
+        },
+        {
+          "id": "q343",
+          "type": "NAT",
+          "marks": 2,
+          "year": null,
+          "topic": "Pipes & Cisterns",
+          "q": "Pipe A fills a cistern in 12 hours, Pipe B in 15 hours, and Pipe C empties it in 20 hours. All three run together for 4 hours, after which C is closed. How many TOTAL hours from the start does it take to fill the cistern?",
+          "o": [],
+          "a": 8,
+          "e": "In 4 h, net fill = 4(1/12 + 1/15 − 1/20) = 2/5. Remaining 3/5 at A + B rate (1/12 + 1/15 = 3/20 per h) takes 4 more hours ⇒ 4 + 4 = 8 hours total."
+        },
+        {
+          "id": "q344",
+          "type": "MSQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Number System",
+          "q": "Let n be any odd integer greater than 1. Which of the following expressions MUST be divisible by 8?",
+          "o": [
+            "n^2 − 1",
+            "n^2 + 3",
+            "(n − 1)(n + 1)",
+            "n^3 − n"
+          ],
+          "a": [
+            0,
+            2,
+            3
+          ],
+          "e": "For odd n = 2k+1, n^2 − 1 = (n−1)(n+1) = 4k(k+1) is always a multiple of 8, and n^3 − n = n(n^2 − 1) is also a multiple of 8. n^2 + 3 ≡ 4 (mod 8)."
+        },
+        {
+          "id": "q345",
+          "type": "MSQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Algebra",
+          "q": "Which of the following statements are ALWAYS true for real numbers a and b with a > b?",
+          "o": [
+            "a + 5 > b + 5",
+            "a^2 > b^2",
+            "−2a < −2b",
+            "a^3 > b^3"
+          ],
+          "a": [
+            0,
+            2,
+            3
+          ],
+          "e": "Adding a constant preserves order, multiplying by −2 reverses order, and x ↦ x^3 is strictly increasing. a^2 > b^2 fails if a = 1, b = −5."
+        },
+        {
+          "id": "q346",
+          "type": "MSQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Set Theory",
+          "q": "In a survey of 50 people, 30 read Newspaper X and 25 read Newspaper Y. Which of the following are POSSIBLE values for the number of people who read BOTH X and Y?",
+          "o": [
+            "4",
+            "10",
+            "25",
+            "28"
+          ],
+          "a": [
+            1,
+            2
+          ],
+          "e": "n(X ∩ Y) ≥ 30 + 25 − 50 = 5, and n(X ∩ Y) ≤ min(30, 25) = 25. Thus 5 ≤ both ≤ 25, making 10 and 25 possible."
+        },
+        {
+          "id": "q347",
+          "type": "MSQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Geometry",
+          "q": "A rectangle has perimeter 20 cm and integer side lengths (in cm). Which of the following can be its area (in cm²)?",
+          "o": [
+            "9",
+            "16",
+            "24",
+            "26"
+          ],
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "e": "l + w = 10 with integer l, w ≥ 1 gives (1,9)=9, (2,8)=16, (3,7)=21, (4,6)=24, (5,5)=25. 26 exceeds the maximum area 25."
+        },
+        {
+          "id": "q348",
+          "type": "MSQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Probability",
+          "q": "Two fair coins are tossed. Which of the following events are mutually independent of the event E = \"First coin shows Head\"?",
+          "o": [
+            "First coin shows Tail",
+            "Second coin shows Head",
+            "Both coins show the same face",
+            "At least one coin shows Head"
+          ],
+          "a": [
+            1,
+            2
+          ],
+          "e": "P(E)=1/2. P(2nd H | E)=1/2 = P(2nd H) (independent). P(same face | E)=1/2 = P(same face) (independent). First Tail is disjoint (dependent), and at least one H has P=1 given E (dependent)."
+        },
+        {
+          "id": "q349",
+          "type": "MSQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Logarithms",
+          "q": "Which of the following equations have x = 4 as a solution?",
+          "o": [
+            "log_2(x) + log_2(x − 2) = 3",
+            "2^(x − 1) = 8",
+            "log_4(x^2) = 4",
+            "log_2(x^2 − 8) = 3"
+          ],
+          "a": [
+            0,
+            1,
+            3
+          ],
+          "e": "At x=4: log_2(4)+log_2(2)=2+1=3 (yes); 2^3=8 (yes); log_4(16)=2 ≠ 4 (no); log_2(16−8)=log_2(8)=3 (yes)."
+        },
+        {
+          "id": "q350",
+          "type": "MSQ",
+          "marks": 2,
+          "year": null,
+          "topic": "Logical Deduction",
+          "q": "Statements: \"Some artists are poets. All poets are dreamers.\"\nWhich conclusions MUST follow?",
+          "o": [
+            "Some artists are dreamers.",
+            "Some dreamers are artists.",
+            "All artists are dreamers.",
+            "Some dreamers are poets."
+          ],
+          "a": [
+            0,
+            1,
+            3
+          ],
+          "e": "Since some artists are poets and all poets are dreamers, those artist-poets are both artists and dreamers (so 'Some artists are dreamers' and 'Some dreamers are artists' follow), and those poets are dreamers ('Some dreamers are poets' follows)."
         }
       ];
 
@@ -7425,11 +7397,12 @@
               ${qType === "NAT" ? `
                 <div>
                   <label for="natAnswerInput" class="muted" style="display:block; font-size:0.84rem; margin-bottom:6px;">
-                    Enter numerical answer (no negative marking for NAT):
+                    Numerical Answer Type (NAT): Enter a numeric value (no negative marking).
                   </label>
                   <input class="nat-input" id="natAnswerInput" type="text" inputmode="decimal" value="${selected !== null && selected !== undefined ? escapeHtml(selected) : ""}" placeholder="e.g. 42 or 3.14" />
                 </div>
               ` : `
+                ${qType === "MSQ" ? `<div class="muted" style="font-size:0.82rem; margin-bottom:8px;">Multiple Select Question (MSQ): Select <strong>all</strong> correct options (no negative marking).</div>` : ""}
                 <div class="options-list">
                   ${q.o.map((opt, optIdx) => {
                     const isSel = qType === "MSQ"
@@ -7437,8 +7410,8 @@
                       : selected === optIdx;
                     return `
                       <button class="option-btn ${isSel ? "selected" : ""}" data-opt="${optIdx}" type="button">
-                        <span class="option-key">${letters[optIdx]}</span>
-                        <span>${escapeHtml(opt)}</span>
+                        <span class="option-key">${qType === "MSQ" ? (isSel ? "✓" : "") : letters[optIdx]}</span>
+                        <span>${qType === "MSQ" ? `<strong>${letters[optIdx]}.</strong> ` : ""}${escapeHtml(opt)}</span>
                       </button>
                     `;
                   }).join("")}
